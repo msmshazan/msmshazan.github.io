@@ -1,21 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Posts on Mohamed Shazan</title>
+    <title>Posts - Mohamed Shazan</title>
     <link>https://msmshazan.github.io/posts/</link>
-    <description>Recent content in Posts on Mohamed Shazan</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Mohamed Shazan, programmer working on realtime graphics, systems and games.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 01 Feb 2021 10:58:11 +0530</lastBuildDate><atom:link href="https://msmshazan.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <copyright>&#169; 2026 Mohamed Shazan</copyright>
+    <lastBuildDate>Sat, 19 Dec 2026 16:52:32 &#43;0530</lastBuildDate>
+    <atom:link href="https://msmshazan.github.io/posts/index.xml" rel="self" type="application/rss+xml"/>
+    
     <item>
-      <title>Simple tips to Optimize Web Site Performance</title>
+      <title>Simple tips to optimize website performance</title>
       <link>https://msmshazan.github.io/posts/web-performance-optimization/</link>
-      <pubDate>Mon, 01 Feb 2021 10:58:11 +0530</pubDate>
-      
+      <pubDate>Mon, 01 Feb 2021 10:58:11 &#43;0530</pubDate>
+      <description>Small changes that make a web page load faster</description>
       <guid>https://msmshazan.github.io/posts/web-performance-optimization/</guid>
-      <description>Using CSS Sprites and reduce resource fetches in a website Ever noticed you do multiple fetches to get lots of icons and your site has to wait for all fetches to complete therefore increasing site startup time.
-To solve this images/icons are packed into a sprite sheet to reduce the number of image resources that need to be fetched in order to display a page.
-For more technical details Click Here.</description>
     </item>
     
   </channel>
